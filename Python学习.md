@@ -7,5 +7,5 @@
 5. ln -s /usr/local/bin/Python-3.6.3 /usr/bin/python
 6. 此时python3 安装完毕 ，yum会无法使用。
 `vim  /usr/bin/yum
- 把第一行中的#!/usr/bin/python 改成#!/usr/bin/python2.7.5。至此，centos中python自2.x升级3.x完成
+ 把第一行中的#!/usr/bin/python 改成#!/usr/bin/python2.6。至此，centos中python自2.x升级3.x完成
 `
