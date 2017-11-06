@@ -9,4 +9,4 @@
 `vim  /usr/bin/yum
  把第一行中的#!/usr/bin/python 改成#!/usr/bin/python2.6。至此，centos中python自2.x升级3.x完成
 `
-其他依赖python2的命令可以同样更新，例如pip。 注： ****Python3使用pip3
+其他依赖python2的命令可以同样更新，例如pip。 注： ****Python3使用pip3****
